@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and cite the source publications (Finance Division, Government of Pakistan; State Bank of Pakistan)."
+type: dataset
+title: "Pakistan Fiscal Panel, FY2002-FY2026: federal interest payments, NFC transfers and education spending"
+version: "1.0"
+date-released: "2026-12-30"
+authors:
+  - given-names: "Faizan"
+    family-names: "Ali"
+    affiliation: "Sahih Data"
+license: CC-BY-4.0
+repository-code: "https://github.com/SahihData/pakistan-fiscal-panel"
+url: "https://www.kaggle.com/datasets/faizan313354/pakistan-fiscal-panel-fy2002-fy2026"
+keywords:
+  - Pakistan
+  - public finance
+  - interest payments
+  - NFC award
+  - fiscal federalism
+  - education spending
+abstract: >-
+  A 350-row panel of Pakistan's federal interest payments, NFC transfers to the
+  four provinces and public education spending, FY2002-FY2026, in Rs million.
+  Each figure carries its source publication, an independent second source where
+  one exists, and a flag where official sources disagree. Compiled from Finance
+  Division and State Bank of Pakistan publications; not an official statistic.
