@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1 (30 December 2026)
+
+Stata and R files. No figures changed.
+
+- `stata/`: every table as a .dta file (Stata 14 or later) with variable labels, value labels for series and government, and a numeric fiscal year `fy`.
+- `stata/load_fiscal_panel.do`: builds the .dta files from the CSVs with all labels and runs a short example.
+- `r/load_fiscal_panel.R`: loads every CSV with readr, adds factors, labels and `fy`, and runs the same example.
+- README: new section "Using it in Stata or R".
+
 ## 1.0 (30 December 2026)
 
 First public release.

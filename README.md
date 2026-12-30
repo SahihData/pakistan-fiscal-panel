@@ -5,7 +5,7 @@ Federal interest payments, NFC transfers to the provinces and public education s
 - **Coverage:** fiscal years FY2002 to FY2026 (FY2002 = July 2001 to June 2002)
 - **Rows:** 350 in the long panel (14 series by government, 25 years each)
 - **Unit:** Rs million, nominal (no inflation adjustment)
-- **Version:** 1.0, released 30 December 2026
+- **Version:** 1.1, released 30 December 2026 (1.1 adds Stata and R files; no figures changed)
 - **Published by:** Sahih Data
 - **Compiled by:** Faizan Ali
 
@@ -30,6 +30,27 @@ All figures come from Government of Pakistan and State Bank of Pakistan publicat
 | `scripts/` | Python scripts that hold the transcribed figures, run the checks and rebuild every file in `data/` |
 | `docs/verification_note_interest.md` | How each interest figure was checked |
 | `docs/sources.md` | Every source publication with its address |
+| `stata/*.dta` | Every table as a Stata file (Stata 14 or later), with variable labels, value labels for series and government, and a numeric fiscal year `fy` |
+| `stata/load_fiscal_panel.do` | Do-file that builds the .dta files from the CSVs, with all labels, and runs a short example |
+| `r/load_fiscal_panel.R` | R script that loads every CSV with labels and factors and runs the same example |
+
+## Using it in Stata or R
+
+**Stata:** open a ready-made file, for example `use stata/pakistan_fiscal_panel_fy2002_fy2026_long.dta`, or run `do stata/load_fiscal_panel.do` from the repository folder to rebuild every .dta from the CSVs and run the example. On Kaggle all files sit in one folder, and the do-file finds the CSVs there too; elsewhere set `global SAHIH_DATA "path"` first.
+
+**R:** `source("r/load_fiscal_panel.R")` puts every table in the list `sahih` and runs the example. It needs the readr package; with haven installed it also reads the .dta file.
+
+The example shows the average yearly growth of federal interest payments and their ratio to NFC transfers.
+
+The Stata and R files hold the same values as the CSVs. They add only this coding:
+
+| Variable | Coding |
+|---|---|
+| `series` | 1 Interest payments, total; 2 Interest payments, domestic debt; 3 Interest payments, foreign debt; 4 NFC transfers to provinces; 5 Education spending |
+| `government` | 1 Federal; 2 Punjab; 3 Sindh; 4 Khyber Pakhtunkhwa; 5 Balochistan; 6 All provinces; 7 Pakistan (total). Also used in `education_crosscheck_es_vs_pie` |
+| `fy` | Fiscal year as a number, the year it ends: 2002 = FY2002 = July 2001 to June 2002 (all tables except the discrepancy log) |
+
+In R the coded columns are factors with these labels, in this order. The panel unit is series and government: in Stata, `egen panel_id = group(series government)` then `xtset panel_id fy`. The discrepancy log is saved as `fiscal_panel_discrepancies.dta`, so the file names do not clash with the other Sahih Data dataset.
 
 ## Columns (long panel)
 
@@ -107,7 +128,7 @@ If you are a publisher of one of the sources and want a figure changed or remove
 
 ## How to cite
 
-> Faizan Ali (2026). *Pakistan Fiscal Panel, FY2002-FY2026: federal interest payments, NFC transfers and education spending* (Version 1.0) [Data set]. Sahih Data. https://github.com/SahihData/pakistan-fiscal-panel. Compiled from Finance Division, Government of Pakistan, and State Bank of Pakistan publications.
+> Faizan Ali (2026). *Pakistan Fiscal Panel, FY2002-FY2026: federal interest payments, NFC transfers and education spending* (Version 1.1) [Data set]. Sahih Data. https://github.com/SahihData/pakistan-fiscal-panel. Compiled from Finance Division, Government of Pakistan, and State Bank of Pakistan publications.
 
 A machine-readable citation is in `CITATION.cff`.
 
