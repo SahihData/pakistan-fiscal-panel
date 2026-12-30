@@ -1,0 +1,36 @@
+fiscal_year,government,economic_survey_rs_mn,economic_survey_type,pie_rs_mn,pie_type,survey_vs_pie_pct,flag
+FY2020,federal,114566,PRSP provisional accounts,115690,FABS actual,-1.0,
+FY2020,punjab,372940,PRSP provisional accounts,364944,FABS actual,2.2,
+FY2020,sindh,170455,PRSP provisional accounts,169252,FABS actual,0.7,
+FY2020,khyber_pakhtunkhwa,181301,PRSP provisional accounts,164413,FABS actual,10.3,Economic Survey differs from FABS by more than 10%
+FY2020,balochistan,61751,PRSP provisional accounts,42426,FABS actual,45.5,Economic Survey differs from FABS by more than 10%
+FY2021,federal,96620,PRSP provisional accounts,124581,FABS actual,-22.4,Economic Survey differs from FABS by more than 10%
+FY2021,punjab,381424,PRSP provisional accounts,369522,FABS actual,3.2,
+FY2021,sindh,194256,PRSP provisional accounts,193701,FABS actual,0.3,
+FY2021,khyber_pakhtunkhwa,64066,PRSP provisional accounts,205346,FABS actual,-68.8,Economic Survey differs from FABS by more than 10%
+FY2021,balochistan,65860,PRSP provisional accounts,63295,FABS actual,4.1,
+FY2022,federal,57855,PRSP provisional accounts,125167,FABS actual,-53.8,Economic Survey differs from FABS by more than 10%
+FY2022,punjab,435799,PRSP provisional accounts,426008,FABS actual,2.3,
+FY2022,sindh,220826,PRSP provisional accounts,222885,FABS actual,-0.9,
+FY2022,khyber_pakhtunkhwa,310626,PRSP provisional accounts,231468,FABS actual,34.2,Economic Survey differs from FABS by more than 10%
+FY2022,balochistan,76548,PRSP provisional accounts,73852,FABS actual,3.7,
+FY2023,federal,149043,PRSP provisional accounts,146938,FABS actual,1.4,
+FY2023,punjab,492728,PRSP provisional accounts,491817,FABS actual,0.2,
+FY2023,sindh,263557,PRSP provisional accounts,260284,FABS actual,1.3,
+FY2023,khyber_pakhtunkhwa,253894,PRSP provisional accounts,253101,FABS actual,0.3,
+FY2023,balochistan,91833,PRSP provisional accounts,84930,FABS actual,8.1,
+FY2024,federal,,missing,159302,FABS actual,,
+FY2024,punjab,,missing,564672,FABS actual,,
+FY2024,sindh,,missing,328718,FABS actual,,
+FY2024,khyber_pakhtunkhwa,,missing,321413,FABS actual,,
+FY2024,balochistan,,missing,103167,FABS actual,,
+FY2025,federal,183186,"PRSP, full year",191650,ABS budget allocation,-4.4,
+FY2025,punjab,177985,"PRSP, full year",673315,ABS budget allocation,-73.6,
+FY2025,sindh,369139,"PRSP, full year",507577,ABS budget allocation,-27.3,
+FY2025,khyber_pakhtunkhwa,94786,"PRSP, full year",349674,ABS budget allocation,-72.9,
+FY2025,balochistan,136933,"PRSP, full year",161625,ABS budget allocation,-15.3,
+FY2026,federal,46272,"PRSP, July-March only",168507,ABS budget allocation,-72.5,
+FY2026,punjab,175766,"PRSP, July-March only",811079,ABS budget allocation,-78.3,
+FY2026,sindh,105482,"PRSP, July-March only",654174,ABS budget allocation,-83.9,
+FY2026,khyber_pakhtunkhwa,23990,"PRSP, July-March only",397166,ABS budget allocation,-94.0,
+FY2026,balochistan,4990,"PRSP, July-March only",157348,ABS budget allocation,-96.8,
