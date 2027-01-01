@@ -135,3 +135,26 @@ A machine-readable citation is in `CITATION.cff`.
 ## Corrections
 
 Found an error? Open an issue with the year, the series and the page of the source publication. Corrections are listed in `CHANGELOG.md`.
+
+## Automated spending summary
+
+This repo runs a small AI pipeline with GitHub Actions. Whenever the panel CSV is updated, or the workflow is run by hand from the Actions tab, it:
+
+1. Loads the data with pandas and keeps development spending for FY2017 to FY2025.
+2. Uses each province's own actual figures, and fills gaps with Finance Division figures, which are flagged.
+3. Calculates each province's total budget, total spending and share spent, and converts amounts to billions of rupees.
+4. Sends that table to Google Gemini, which writes one line per province plus a notes line. All maths is done in pandas; the AI only writes.
+5. Emails the summary through Gmail and saves it as SUMMARY.md.
+
+### Latest result (FY2017 to FY2025 combined)
+
+| Province | Budget (Rs billion) | Spent (Rs billion) | Share spent |
+|---|---|---|---|
+| Sindh | 3,953.8 | 2,366.6 | 59.9% |
+| Khyber Pakhtunkhwa | 2,692.4 | 1,655.5 | 61.5% |
+| Balochistan | 1,646.9 | 1,135.0 | 68.9% |
+| Punjab | 4,852.0 | 4,415.3 | 91.0% |
+
+Sindh's figures, and Khyber Pakhtunkhwa's for FY2017, come from the Finance Division because the provinces publish no development actuals for them.
+
+Files: `.github/workflows/budget-summary.yml` and `scripts/summarize.py`. The Gemini key and Gmail login are stored as GitHub secrets, never in the code.
