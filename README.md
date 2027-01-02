@@ -130,7 +130,7 @@ If you are a publisher of one of the sources and want a figure changed or remove
 
 > Faizan Ali (2026). *Pakistan Fiscal Panel, FY2002-FY2026: federal interest payments, NFC transfers and education spending* (Version 1.1) [Data set]. Sahih Data. https://github.com/SahihData/pakistan-fiscal-panel. Compiled from Finance Division, Government of Pakistan, and State Bank of Pakistan publications.
 
-A machine-readable citation is in `CITATION.cff`.
+A machine-readable citation is in `CITATION.cff`. Also from Sahih Data: *Pakistan Provincial Budget vs Actual Spending, FY2017-FY2026* (https://github.com/SahihData/pakistan-provincial-budget-vs-actual) and *Punjab Education Funding, 2025-26* (https://github.com/SahihData/punjab-education-funding-2025-26).
 
 ## Corrections
 
